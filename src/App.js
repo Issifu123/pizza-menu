@@ -1,5 +1,16 @@
+// scr/App.js
+//import "./App.css";
 import logo from "./logo.svg";
 
+//ceating the components HEADER for the pizza app
+function Header() {
+  return;
+  <div>
+    <h2> Our Header </h2>
+  </div>;
+}
+
+//Ceating the Pizza components
 function Pizza() {
   return (
     <div className="pizza">
@@ -13,30 +24,27 @@ function Pizza() {
   );
 }
 
-//ceating the components HEADER for the pizza app
-function Header() {
-  return;
-  <div>
-    <h2> Our Header </h2>
-  </div>;
-}
-
 //creating the components MENU for the pizza app
 function Menu() {
   return (
-    <div className="menu">
+    <main className="menu">
       <h2>Our Menu</h2>
-      {/* the pizza components will go in here*/}
-    </div>
+
+      <Pizza />
+      <Pizza />
+      <Pizza />
+      <Pizza />
+      <Pizza />
+      <Pizza />
+    </main>
   );
 }
 
 //creating the FOOTER for the pizzeria app
-function Footer(){
-  return(
+function Footer() {
+  return (
     <footer className="footer">
-      We are currently Open.
-
+      We are currently Open - {new Date().toLocaleDateString()}
     </footer>
   );
 }
@@ -49,11 +57,8 @@ function App() {
       <p>Proudly Dagban PIZZA😁</p>
 
       <Header />
-
-      <Pizza />
-      <Pizza />
-      <Pizza />
-      <Pizza />
+      <Menu />
+      <Footer />
     </div>
   );
 }
