@@ -6,7 +6,7 @@ const pizzaData = [
     photoName: "pizzas/focaccia.jpg",
     soldOut: false,
   },
-  {
+  {  
     name: "Pizza Margherita",
     ingredients: "Tomato and mozarella",
     price: 10,
